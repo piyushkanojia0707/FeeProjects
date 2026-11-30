@@ -14,9 +14,11 @@ import { SignUp } from "./SignUp";
 
 const Home = lazy(() => import("./Home"));
 
-const Students = lazy(() => import("./Students"));
+// const Students = lazy(() => import("./App.jsx"));
 
 import { Protected } from "./Protected";
+
+import { App } from "./App.jsx";
 
 createRoot(document.getElementById("root")).render(
     <StrictMode>
@@ -34,7 +36,7 @@ createRoot(document.getElementById("root")).render(
                 <Route path = "/signin" element={<SignIn />} />
                 <Route path = "/signup" element={<SignUp />} />
                 <Route element = {<Protected />}>
-                <Route path = "/students" element = {<Students/>} />
+                <Route path = "/dashboard" element = {<App/>} />
                 </Route>
                 <Route path = "/logout" element={<Home />} />
             </Routes>
