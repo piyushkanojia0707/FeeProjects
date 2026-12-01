@@ -10,6 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
     "@thunderid/node": "^1.18.0",
     "@vitejs/plugin-react": "latest",
     "axios": "^1.21.1",
@@ -17,6 +18,7 @@
     "react-dom": "latest",
     "react-router-dom": "^7.18.5",
     "react-toastify": "^11.2.0",
-    "vite": "latest"
+    "vite": "latest",
+    "zustand": "^5.1.0"
   }
 }
