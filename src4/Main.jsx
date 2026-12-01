@@ -11,13 +11,13 @@ import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import "./index.css";
 
-import { Session } from "./Session";
-import { SignIn } from "./SignIn";
-import { SignUp } from "./SignUp";
-import { Protected } from "./Protected";
+import { Session } from "./Session.jsx";
+import { SignIn } from "./SignIn.jsx";
+import { SignUp } from "./SignUp.jsx";
+import { Protected } from "./Protected.jsx";
 import { App } from "./App.jsx";
 
-const Home = lazy(() => import("./Home"));
+const Home = lazy(() => import("./Home.jsx"));
 
 createRoot(document.getElementById("root")).render(
     <StrictMode>
